@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eren Durmuş - Özel Tasarım Mücevherat</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💎</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              obsidian: '#fdfcfb', // Artık açık bir kurumsal renk
+              ivory: '#fdfcfb',
+              charcoal: '#2d2926',
+              gold: {
+                50: '#fbf8eb', 100: '#f5eccd', 200: '#edd89b', 300: '#e4c063',
+                400: '#dca938', 500: '#d48d1e', 600: '#b86e16', 700: '#934f14',
+                800: '#793f16', 900: '#643416',
+              },
+            },
+            fontFamily: {
+              serif: ['Georgia', 'serif'],
+              sans: ['Inter', 'sans-serif'],
+            },
+            animation: {
+              'soft-pulse': 'softPulse 8s infinite alternate ease-in-out',
+              'shimmer-fast': 'shimmer 2s infinite linear',
+            },
+            keyframes: {
+              softPulse: {
+                '0%': { transform: 'scale(1) translate(0, 0)', opacity: '0.2' },
+                '100%': { transform: 'scale(1.1) translate(20px, -20px)', opacity: '0.4' },
+              },
+              shimmer: {
+                '0%': { backgroundPosition: '-200% center' },
+                '100%': { backgroundPosition: '200% center' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { background-color: #fdfcfb; margin: 0; overflow-x: hidden; color: #2d2926; }
+      .bg-luxury-mesh {
+        background-image: 
+          radial-gradient(at 0% 0%, hsla(43, 67%, 45%, 0.05) 0px, transparent 50%), 
+          radial-gradient(at 100% 100%, hsla(36, 100%, 30%, 0.05) 0px, transparent 50%);
+        background-attachment: fixed;
+      }
+      .scrollbar-hide::-webkit-scrollbar { display: none; }
+      .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+      
+      .diamond-btn {
+        background: linear-gradient(135deg, #d48d1e 0%, #f5eccd 50%, #b86e16 100%);
+        background-size: 200% auto;
+        transition: 0.5s;
+        box-shadow: 0 10px 30px -10px rgba(212,141,30,0.3);
+      }
+      .diamond-btn:hover {
+        background-position: right center;
+        box-shadow: 0 20px 40px -10px rgba(212,141,30,0.5);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

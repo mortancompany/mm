@@ -1,0 +1,8 @@
+{
+  "name": "Eren Durmuş Kuyumculuk",
+  "description": "Eren Durmuş Özel Tasarım Mücevherat. Canlı altın fiyatları, ürün vitrini ve profesyonel mücevher danışmanlığı.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
